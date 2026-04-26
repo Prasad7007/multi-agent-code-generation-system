@@ -1,0 +1,40 @@
+/* Center the calculator container and limit its width */
+.calculator {
+  max-width: 400px;
+  margin: auto;
+}
+
+/* Display styling */
+#calc-display {
+  font-size: 2rem;
+  height: 3rem;
+  text-align: right;
+  background-color: #f8f9fa;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
+
+/* Button styling */
+.calc-button {
+  width: 100%;
+  height: 3rem;
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Focus state for accessibility */
+.calc-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,.25);
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+  .calculator {
+    padding: 0.5rem;
+  }
+
+  .calc-button {
+    font-size: 1rem;
+  }
+}

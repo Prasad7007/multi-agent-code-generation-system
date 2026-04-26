@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Calculator</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container mt-5 calculator">
+        <input type="text" id="calc-display" class="form-control mb-3" readonly>
+        <div class="row g-2">
+            <!-- Row 1 -->
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="7">7</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="8">8</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="9">9</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="/">/</button>
+            </div>
+            <!-- Row 2 -->
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="4">4</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="5">5</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="6">6</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="*">*</button>
+            </div>
+            <!-- Row 3 -->
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="1">1</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="2">2</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="3">3</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="-">-</button>
+            </div>
+            <!-- Row 4 -->
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="C">C</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="0">0</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value=".">.</button>
+            </div>
+            <div class="col-3">
+                <button class="btn btn-primary calc-button w-100" data-value="=">=</button>
+            </div>
+            <!-- Row 5 -->
+            <div class="col-12">
+                <button class="btn btn-primary calc-button w-100" data-value="+">+</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
